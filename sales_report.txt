@@ -1,0 +1,10 @@
+SALES REPORT
+============
+Number of orders: 5
+Total revenue: 3000.00
+Top product by revenue: School Bag (1950.00)
+
+Revenue by product:
+- School Bag: 1950.00
+- Notebook: 750.00
+- Pen: 300.00
